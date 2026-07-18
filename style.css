@@ -1,0 +1,43 @@
+h1{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
+.container{
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    width:400px;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.box{
+    height: 160px;
+    width: 160px;
+    border: 7px solid black;
+    display: inline-block;
+    border-radius: 20%;
+    margin:10px 20px 5px 0px;
+}
+.box1{
+    background-color: rgb(203, 98, 128);
+}
+.box2{
+    background-color: rgb(115, 168, 190);
+}
+.box3{
+    background-color: rgb(237, 159, 86);
+}
+.box4{
+    background-color: rgb(135, 158, 243);
+}
+.gameflash{
+    background-color: white;
+}
+.userflash{
+    background-color: green;
+}
+.gameover{
+    background-color: red;
+}
