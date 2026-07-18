@@ -8,12 +8,15 @@ let highScores=[];
 let started=false;
 let level=0;
 let color=["pink","green","orange","blue"];
-document.addEventListener("keypress",()=>{
-    if(started==false){
-        started=true;
+function startGame() {
+    if (!started) {
+        started = true;
         levelup();
     }
-})
+}
+
+document.addEventListener("keypress", startGame);      // Desktop
+document.addEventListener("touchstart", startGame);   // Mobile    
 function levelup(){
     userSeq=[];
     level++;
